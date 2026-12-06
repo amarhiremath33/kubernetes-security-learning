@@ -1,0 +1,31 @@
+# Kubernetes and cluster secrets (never commit these)
+kubeconfig
+config
+*.kubeconfig
+.kube/
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secret*.yaml
+*secret*.yml
+.env
+.env.*
+
+# Terraform and cloud state (can contain secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Windows and editor junk
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Scan output that may include sensitive data
+*-report.json
+*.sarif
