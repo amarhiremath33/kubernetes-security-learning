@@ -1,0 +1,12 @@
+services:
+  visit-counter:
+    build: .
+    ports:
+      - "8081:5000"
+    volumes:
+      - appdata:/app/data
+
+volumes:
+  appdata:
+    external: true
+    name: appdata
